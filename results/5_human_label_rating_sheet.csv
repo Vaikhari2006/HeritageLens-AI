@@ -1,0 +1,13 @@
+theme_id,auto_label,keywords,passages_count,coherence_npmi,human_rating_1_to_5,evaluator_notes
+0,provincial / revenue / government,"provincial, revenue, government, finance, imperial, expenditure, provinces, revenues, india, governments, financial, budget",411,0.38,,
+1,untouchables / hindus / untouchable,"untouchables, hindus, untouchable, village, hindu, untouchability, caste, gandhi, social, did, harijans, congress",481,0.203,,
+2,manu / shudra / kshatriya,"manu, shudra, kshatriya, man, brahmin, brahmana, brahman, king, vaishya, food, born, sacrifice",616,0.289,,
+3,caste / social / religion,"caste, social, religion, society, hindu, man, hindus, life, religious, class, castes, people",755,0.149,,
+4,muslim / muslims / pakistan,"muslim, muslims, pakistan, hindus, hindu, india, musalmans, congress, communal, league, national, political",568,0.264,,
+5,gold / currency / standard,"gold, currency, standard, silver, exchange, rupee, value, india, rupees, coinage, government, prices",559,0.411,,
+6,federal / federation / legislature,"federal, federation, legislature, government, governor, states, constitution, executive, india, act, state, powers",577,0.232,,
+7,depressed / classes / representation,"depressed, classes, representation, seats, government, committee, community, electorates, class, communities, population, minority",591,0.206,,
+8,gods / king / son,"gods, king, son, brahma, indra, vishnu, rishis, earth, sons, vishvamitra, krishna, sacrifice",494,0.331,,
+9,amendment / house / committee,"amendment, house, committee, government, minister, bombay, member, university, act, point, friend, question",738,0.126,,
+10,india / bombay / population,"india, bombay, population, states, indian, state, linguistic, maharashtra, people, total, land, provinces",691,0.126,,
+11,veda / shudras / vedas,"veda, shudras, vedas, rig, brahmins, aryans, gita, aryan, vedic, literature, word, shudra",604,0.268,,

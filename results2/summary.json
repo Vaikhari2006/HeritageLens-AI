@@ -1,0 +1,10 @@
+{
+  "documents": 7085,
+  "vocabulary": 21135,
+  "svd_dims": 50,
+  "variance_kept": 0.128,
+  "chosen_k": 12,
+  "kmeans_vs_hierarchical_ARI": 0.369,
+  "kmeans_stability_ARI_over_seeds": 0.664,
+  "using_sample_data": false
+}
